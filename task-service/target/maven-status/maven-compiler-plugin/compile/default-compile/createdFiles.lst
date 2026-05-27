@@ -1,0 +1,6 @@
+com\example\taskservice\repository\TaskRepository.class
+com\example\taskservice\controller\TaskController.class
+com\example\taskservice\service\UserServiceClient.class
+com\example\taskservice\service\TaskService.class
+com\example\taskservice\TaskServiceApplication.class
+com\example\taskservice\model\Task.class
